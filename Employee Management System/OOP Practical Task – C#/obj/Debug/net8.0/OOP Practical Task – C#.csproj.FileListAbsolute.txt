@@ -1,0 +1,15 @@
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\bin\Debug\net8.0\OOP Practical Task – C#.exe
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\bin\Debug\net8.0\OOP Practical Task – C#.deps.json
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\bin\Debug\net8.0\OOP Practical Task – C#.runtimeconfig.json
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\bin\Debug\net8.0\OOP Practical Task – C#.dll
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\bin\Debug\net8.0\OOP Practical Task – C#.pdb
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\obj\Debug\net8.0\OOP Practical Task – C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\obj\Debug\net8.0\OOP Practical Task – C#.AssemblyInfoInputs.cache
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\obj\Debug\net8.0\OOP Practical Task – C#.AssemblyInfo.cs
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\obj\Debug\net8.0\OOP Practical Task – C#.csproj.CoreCompileInputs.cache
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\obj\Debug\net8.0\OOP Practical Task – C#.sourcelink.json
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\obj\Debug\net8.0\OOP Practical Task – C#.dll
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\obj\Debug\net8.0\refint\OOP Practical Task – C#.dll
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\obj\Debug\net8.0\OOP Practical Task – C#.pdb
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\obj\Debug\net8.0\OOP Practical Task – C#.genruntimeconfig.cache
+C:\Users\widaa\OneDrive\Desktop\Backend-Soultion\OOP Practical Task – C#\OOP Practical Task – C#\obj\Debug\net8.0\ref\OOP Practical Task – C#.dll
